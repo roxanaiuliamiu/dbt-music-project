@@ -1,0 +1,16 @@
+target/
+dbt_packages/
+logs/
+profiles.yml
+.env
+*.log
+*.pyc
+__pycache__/
+dbt-env/
+.vscode/
+.vscode-server/
+.idea/
+*.swp
+.DS_Store
+*.pem
+*.key
